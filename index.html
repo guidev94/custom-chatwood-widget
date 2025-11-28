@@ -2,29 +2,20 @@
 <html lang="pt-BR">
 <head>
 <style>
-  /* Reduz a largura do widget do Chatwoot */
-  iframe#chatwoot_live_chat_widget {
-    width: 320px !important;
-    max-width: 100vw !important;
-  }
-  /* Garante que o input fique colado ao rodapé do widget */
-  body .woot-widget-holder .woot--input-bar {
-    margin-bottom: 0 !important;
-    padding-bottom: 0 !important;
-  }
+
 </style>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Chat Customizado</title>
 <style>
-  /* Reset básico de estilos */
+  /* Reset de estilos */
   * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
   }
 
-  /* Estilização do body e centralização */
+  /* Centraliza o conteúdo na tela */
   body {
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
@@ -34,7 +25,6 @@
     justify-content: center;
   }
 
-  /* Variáveis de cores e sombras */
   /* Variáveis globais de cor e sombra */
   :root {
     --primary-red: #DC2626;
@@ -43,7 +33,6 @@
     --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
   }
 
-  /* Animações */
   /* Animações para microinterações visuais */
   @keyframes slideInUp {
     from { transform: translateY(20px); opacity: 0; }
@@ -65,14 +54,12 @@
     50% { transform: scale(1.15); }
   }
 
-  /* Ocultar botão padrão do Chatwoot */
   /* Esconde o botão padrão do Chatwoot */
   .woot-widget-bubble,
   .woot--bubble-holder {
     display: none !important;
   }
 
-  /* Customização do Widget aberto */
   /* Customização visual do iframe do widget */
   iframe#chatwoot_live_chat_widget {
     width: 420px !important;
@@ -277,100 +264,10 @@
     }
   }
 
-<style>
-/* Dark theme e paleta vermelha para o widget Chatwoot */
-iframe#chatwoot_live_chat_widget {
-  filter: drop-shadow(0 0 16px #dc2626);
-}
-
-/* Aplica tema escuro e padding no input via CSS global para o conteúdo do iframe */
-body .woot-widget-holder,
-body .woot-widget-holder .woot--conversation,
-body .woot-widget-holder .woot--input-bar,
-body .woot-widget-holder .woot--input-bar input,
-body .woot-widget-holder .woot--input-bar textarea,
-body .woot-widget-holder .woot--header,
-body .woot-widget-holder .woot--msg,
-body .woot-widget-holder .woot--msg .woot--sender,
-body .woot-widget-holder .woot--msg .woot--bubble {
-  background: #18181b !important;
-  color: #f4f4f5 !important;
-  border-color: #27272a !important;
-}
-body .woot-widget-holder .woot--header {
-  background: #b91c1c !important;
-  color: #fff !important;
-  border-bottom: 2px solid #dc2626 !important;
-  box-shadow: 0 2px 12px 0 #b91c1c;
-  animation: subtleGlow 2s infinite;
-}
-body .woot-widget-holder .woot--input-bar {
-  background: #18181b !important;
-  border-radius: 0 0 16px 16px !important;
-  border-top: 1px solid #b91c1c !important;
-  transition: box-shadow 0.2s;
-  padding-bottom: 12px !important;
-}
-body .woot-widget-holder .woot--input-bar:focus-within {
-  box-shadow: 0 0 0 2px #dc2626;
-}
-body .woot-widget-holder .woot--input-bar input,
-body .woot-widget-holder .woot--input-bar textarea {
-  background: #18181b !important;
-  color: #f4f4f5 !important;
-  border: 1px solid #b91c1c !important;
-  border-radius: 8px !important;
-  transition: border 0.2s, box-shadow 0.2s;
-}
-body .woot-widget-holder .woot--input-bar input:focus,
-body .woot-widget-holder .woot--input-bar textarea:focus {
-  border: 1.5px solid #dc2626 !important;
-  box-shadow: 0 0 0 2px #dc2626;
-}
-body .woot-widget-holder .woot--msg .woot--bubble {
-  background: #b91c1c !important;
-  color: #fff !important;
-  border-radius: 16px 16px 4px 16px !important;
-  animation: slideInUp 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  transition: background 0.2s, color 0.2s;
-}
-body .woot-widget-holder .woot--msg.woot--agent .woot--bubble {
-  background: #dc2626 !important;
-  color: #fff !important;
-  border-radius: 16px 16px 16px 4px !important;
-}
-body .woot-widget-holder .woot--msg .woot--sender {
-  color: #dc2626 !important;
-  font-weight: 700;
-  letter-spacing: 0.5px;
-}
-body .woot-widget-holder .woot--msg .woot--time {
-  color: #fca5a5 !important;
-}
-body .woot-widget-holder .woot--button,
-body .woot-widget-holder .woot--send-button {
-  background: #dc2626 !important;
-  color: #fff !important;
-  border-radius: 8px !important;
-  transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
-}
-body .woot-widget-holder .woot--button:hover,
-body .woot-widget-holder .woot--send-button:hover {
-  background: #b91c1c !important;
-  box-shadow: 0 2px 8px 0 #dc2626;
-  transform: scale(1.05);
-}
-body .woot-widget-holder .woot--button:active,
-body .woot-widget-holder .woot--send-button:active {
-  background: #991b1b !important;
-  transform: scale(0.97);
-}
 </style>
-
 
 </head>
 <body>
-
 <!-- Botão customizado que substitui o launcher padrão do Chatwoot -->
 <div class="chatwoot-button-container">
   <button class="chatwoot-chat-button" id="chatwoot-btn" aria-label="Abrir chat de atendimento">
